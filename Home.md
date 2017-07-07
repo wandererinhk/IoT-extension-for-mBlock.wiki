@@ -18,7 +18,7 @@ Please read this pages carefully before actual usage.
 	* Tested and built for AT version 0.9.2.2
 	* Since the ESP8266 chip on Me Wifi Module has only 512 KB of flash memory, cannot use more up-to-date firmware		
 	* User may flash the firmware using a USB to TTL adapter
-	* User can also use flashed Wifi Module in "IoT WiFi Module Set" sold by Makeblock HK
+	* User can also use flashed Wifi Module in "IoT WiFi Module Set" sold by [Makeblock HK](http://makeblock.hk/)
 * This extension only works on Arduino mode
 * This extension use quite a lot of memory, may leads to unstable performance (especially mBot and Orion)
 	* mCore/Orion/Uno : 2056 bytes of SRAM
@@ -43,7 +43,7 @@ Please read this pages carefully before actual usage.
 	* 本擴展基於AT version 0.9.2.2 指令集
 	* 由於Me Wifi Module 使用的ESP8266昌片只有512 KB的flash memory,暫時無法更新到最新的韌體(需要1024KB)
 	* 使用者可用USB到TTL轉接器來更新韌體
-	* 使用者亦可從Makeblock HK購買已刷韌體的Me Wifi Module
+	* 使用者亦可從[Makeblock HK](http://makeblock.hk/)購買已刷韌體的Me Wifi Module
 * 本擴展只能在mBlock的Arduino mode中使用
 * 本擴展將使用主控板上大量的SRAM,可能導致主控板不穩定(特別是mCore和Orion)
 	* mCore/Orion/Uno : 共有2056 bytes的SRAM
