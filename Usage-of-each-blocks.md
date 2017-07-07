@@ -20,7 +20,7 @@
 * Connect to desired AP, will obtain IP automatically
 * **IMPORTANT: must add a "\" after SSID and Password!**
 	* Due to problematic issue of using string in mBlock
-* This block is deliberately designed to be a boolean function
+* This block is deliberately designed to be a Boolean function
 	* Always use with "if" or "if-else" blocks to verify connection status
 * This block can take up to 18 seconds for connection
 	* Will return true once connected within the period
@@ -46,7 +46,7 @@
 * Fill-in your channel's API
 	* May get one under "API Key" tab after logged in thingspeak.com
 * Format of "Content" shall be:
-	* field1={data}&field2={data}&{...}&field3={data}
+	* field1={data}&field2={data}&{...}&field8={data}
 	* For uploading 1 field, "Content" would be,
 		* `field1={data}`
 	* For 2 fields,
@@ -73,10 +73,10 @@
 * The maximum number of field supported by maker.ifttt.com is 3
 
 ## Get Weather Info from OpenWeatherMap|API |City ID |Type 
-* **WARNING! This block use a huge (600+ bytes) amount of local variables, perferly use on Auriga/MegaPi/Mega only**
+* **WARNING! This block use a huge (600+ bytes) amount of local variables, preferably to use on Auriga/MegaPi/Mega only**
 * Get current weather data from openweathermap.org
 * This block can take few seconds for downloading data
-	* Will return required content string once sucessfully downloaded
+	* Will return required content string once successfully downloaded
 	* Timeout set to be 5 seconds
 	* Will return false if timeout after 5 seconds
 * Fill-in the API Key of your account
