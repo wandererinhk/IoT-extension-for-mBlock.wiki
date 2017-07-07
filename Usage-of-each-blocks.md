@@ -66,7 +66,7 @@
 * Set the desire EventName in Maker Webhooks Applets
 * Fill-in the API Key of your account
 * Format of "Content" shall be:
-	* value1={data}&value2={data}&value3={data}
+	* `value1={data}&value2={data}&value3={data}`
 * User can use blocks from "Operators" to join strings together
 * If only want to trigger an event without any values, leave "Content" blank
 * It could take a few seconds for the server to carry out the actions
