@@ -4,7 +4,7 @@ Please read this pages carefully before actual usage.
 
 本頁將簡介本擴展的功能，以及使用時的注意事項。
 
-在使用前，請務必閱讀此頁，理解本擴展的限制。
+在使用前，請務必閱讀此頁，理解本擴展的限制。中文版本在英文版後。
 
 ## Features:
 * Use AT commands to config your flashed Me Wifi Module
