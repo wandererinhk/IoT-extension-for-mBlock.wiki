@@ -9,7 +9,7 @@
 * For Me Orion,
 	* Port 3==> RX 13, TX 12 (HIGHLY RECOMMENDED)
 	* Port 4==> RX 2, TX 8   (HIGHLY RECOMMENDED)
-	* Port 6==> RX A3, TX A2
+	* Port 6==> RX 17, TX 16
 	* **IMPORTANT: cannot use Port 1,2,5,7 and 8 on Me Orion!**
 * For Me Auriga,
 	* Port 6 ==> RX 69, TX 64
