@@ -25,7 +25,8 @@ Please read this pages carefully before actual usage.
 		* Tested with 2 variables in maximum (successfully uploaded)
 		* Failed when attempt to upload more than 3 variables
 	* Auriga/MegaPi/Mega: 8192 bytes of SRAM
-		* Tested with 6 variables, using Auriga. In theory, it can upload more easily.
+		* Tested with 8 variables, using Auriga
+		* Reached the maximum number of field supported by thingspeak.com
 * You must use the block "attach Wifi module" in your code before uploading/downloading data
 * You must connect to AP before sending or getting any message through internet
 * The proper way to verify if this extension works is through desired web service (i.e. check if data uploaded to thingspeak.com / triggered event in IFTTT)
@@ -51,7 +52,7 @@ Please read this pages carefully before actual usage.
 	* mCore/Orion/Uno : 共有2056 bytes的SRAM
 		* 測試時最多成功上傳兩個變數
 	* Auriga/MegaPi/Mega: 共有8192 bytes的SRAM
-		* 測試時上傳了六個變數，採用Auriga。原則上可上傳更多。
+		* 測試時上傳了八個變數，採用Auriga。已達到thingspeak.com支援的上傳極限。
 * 在上傳/下載資料前，請先在程式中加上『連接Wifi模組』的指令
 * 在接上Wifi模組後，請先用『連接到AP』指令接上網絡
 * 唯一驗證本擴展是否正常運作的方法，是從瀏覽器檢查資料有否上傳到指定平台
