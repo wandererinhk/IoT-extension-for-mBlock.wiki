@@ -1,15 +1,26 @@
 ## Attach WiFi Module RX@  TX@ 
 * Attach a Me Wifi module/ESP8266 chip to controller board
-* To find out the pin numbers, refer to the numbers next to each port
+* To find out the pin numbers, refer to following:
 * For mCore in particular,
-	* Port 1==> RX 12, TX 11
-	* Port 2==> RX 10, TX 9
-	* Port 3==> RX A3, TX A2
-	* Port 4==> RX A1, TX A0
-* For Mega's analog pins,
+	* Port 1==> RX 12, TX 11 (HIGHLY RECOMMENDED)
+	* Port 2==> RX 10, TX 9  (HIGHLY RECOMMENDED)
+	* Port 3==> RX 17, TX 16
+	* Port 4==> RX 15, TX 14
+* For Me Orion,
+	* Port 3==> RX 13, TX 12 (HIGHLY RECOMMENDED)
+	* Port 4==> RX 2, TX 8   (HIGHLY RECOMMENDED)
+	* Port 6==> RX A3, TX A2
+	* **IMPORTANT: cannot use Port 1,2,5,7 and 8 on Me Orion!**
+* For Me Auriga,
+	* Port 6 ==> RX 69, TX 64
+	* Port 7 ==> RX 68, TX 63
+	* Port 8 ==> RX 67, TX 62
+	* Port 9 ==> RX 66, TX 61
+	* Port 10==> RX 65, TX 60
+	* **IMPORTANT: cannot use Port 1-5 on Me Auriga!**
+* For MegaPi/Mega's analog pins,
 	* pin number  = 54+(number)
 	* eg. A10 = 54+10 = 64
-	* **IMPORTANT: cannot use Port 1-5 on Me Auriga!**
 
 ## WiFi.write
 * Write a line to Me Wifi module
