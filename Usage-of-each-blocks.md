@@ -91,6 +91,7 @@
 	* Timeout set to be 5 seconds
 	* Will return false if timeout after 5 seconds
 * Fill-in the API Key of your account
+* [CityID list](http://openweathermap.org/help/city_list.txt)
 * "Type" can be:
 	* temp		==>in Kelvin (K), -273.15 to convert into Celsius
 	* pressure	==>in HPA
