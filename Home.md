@@ -13,7 +13,6 @@ Please read this pages carefully before actual usage.
 * Get weather info from OpenWeatherMap.com (Suggested to use on Auriga only)
 
 ## Points to note:
-* **IMPORTANT: must add a "\\" after SSID and Password in the "Connect to AP" block!**
 * The Me Wifi Module used must be flashed with suitable firmware. **Factory firmware will not work**
 	* Tested and built for AT version 0.9.2.2
 	* Since the ESP8266 chip on Me Wifi Module has only 512 KB of flash memory, cannot use more up-to-date firmware		
@@ -41,7 +40,6 @@ Please read this pages carefully before actual usage.
 * 從OpenWeatherMap讀取資料(不建議在mCore/Orion使用)
 
 ## 注意事項:
-* **注意: 使用"連接到AP"指令時，必須在SSID及Password兩欄後必需加上"\\"!**
 * 只有已刷非Makeblock原廠韌體的Me Wifi Module才可使用本擴展
 	* 本擴展基於AT version 0.9.2.2 指令集
 	* 由於Me Wifi Module 使用的ESP8266昌片只有512 KB的flash memory,暫時無法更新到最新的韌體(需要1024KB)
