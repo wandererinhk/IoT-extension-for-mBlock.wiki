@@ -7,7 +7,7 @@ Please read this pages carefully before actual usage.
 在使用前，請務必閱讀此頁，理解本擴展的限制。中文版本在英文版後。
 
 ## Features:
-* Use AT commands to config your flashed Me Wifi Module
+* Use AT commands to config your flashed Me Wifi Module (No external library needed)
 * Upload customized data to thingspeak.com
 * Trigger IFTTT events through maker.ifttt.com
 * Get weather info from OpenWeatherMap.com (Suggested to use on Auriga only)
@@ -34,7 +34,7 @@ Please read this pages carefully before actual usage.
 ***
 # 中文版本
 ## 功能:
-* 利用AT指令控制已刷非Makeblock原廠韌體的Me Wifi Module
+* 利用AT指令控制已刷非Makeblock原廠韌體的Me Wifi Module (毋須任何外部程式庫)
 * 上傳資料至thingspeak.com
 * 觸發maker.ifttt.com事件
 * 從OpenWeatherMap讀取資料(不建議在mCore/Orion使用)
@@ -42,7 +42,7 @@ Please read this pages carefully before actual usage.
 ## 注意事項:
 * 只有已刷非Makeblock原廠韌體的Me Wifi Module才可使用本擴展
 	* 本擴展基於AT version 0.9.2.2 指令集
-	* 由於Me Wifi Module 使用的ESP8266昌片只有512 KB的flash memory,暫時無法更新到最新的韌體(需要1024KB)
+	* 由於Me Wifi Module 使用的ESP8266晶片只有512 KB的flash memory,暫時無法更新到最新的韌體(需要1024KB)
 	* 使用者可用USB到TTL轉接器來更新韌體
 	* 使用者亦可從[Makeblock HK](http://makeblock.hk/)購買已刷韌體的Me Wifi Module
 * 本擴展只能在mBlock的Arduino mode中使用
