@@ -29,8 +29,6 @@
 
 ## Connect AP|SSID  |PW
 * Connect to desired AP, will obtain IP automatically
-* **IMPORTANT: must add a "\" after SSID and Password!**
-	* Due to problematic issue of using string in mBlock
 * This block is deliberately designed to be a Boolean function
 	* Always use with "if" or "if-else" blocks to verify connection status
 * This block can take up to 18 seconds for connection
