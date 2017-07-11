@@ -21,8 +21,8 @@ Please read this pages carefully before actual usage.
 * This extension only works on Arduino mode
 * This extension use quite a lot of memory, may leads to unstable performance (especially mBot and Orion)
 	* mCore/Orion/Uno : 2056 bytes of SRAM
-		* Tested with 7 variables in maximum (successfully uploaded)
-		* Failed when attempt to upload 8 variables
+		* Tested with 8 variables (All successfully uploaded)
+		* Have slight chance to fail if using additional libraries (e.g PM 2.5)
 	* Auriga/MegaPi/Mega: 8192 bytes of SRAM
 		* Tested with 8 variables, using Auriga
 		* Reached the maximum number of field supported by thingspeak.com
@@ -48,9 +48,10 @@ Please read this pages carefully before actual usage.
 * 本擴展只能在mBlock的Arduino mode中使用
 * 本擴展將使用主控板上大量的SRAM,可能導致主控板不穩定(特別是mCore和Orion)
 	* mCore/Orion/Uno : 共有2056 bytes的SRAM
-		* 測試時最多成功上傳七個變數
+		* 測試時可上傳八個變數(每個5位元組)(例子:12.34, 123.4, 12345)
+		* 如使用額外的程式庫(如PM 2.5)，可能會使僅有的記憶體更吃緊，導致無法預料和排除的錯誤
 	* Auriga/MegaPi/Mega: 共有8192 bytes的SRAM
-		* 測試時上傳了八個變數，採用Auriga。已達到thingspeak.com支援的上傳極限。
+		* 測試時上傳了八個變數，採用Auriga。已達到thingspeak.com支援的上傳極限
 * 在上傳/下載資料前，請先在程式中加上『連接Wifi模組』的指令
 * 在接上Wifi模組後，請先用『連接到AP』指令接上網絡
 * 唯一驗證本擴展是否正常運作的方法，是從瀏覽器檢查資料有否上傳到指定平台
