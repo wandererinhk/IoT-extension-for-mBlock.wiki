@@ -29,6 +29,7 @@ Please read this pages carefully before actual usage.
 * You must use the block "attach Wifi module" in your code before uploading/downloading data
 * You must connect to AP before sending or getting any message through internet
 * The proper way to verify if this extension works is through desired web service (i.e. check if data uploaded to thingspeak.com / triggered event in IFTTT)
+* For IFTTT block, you may use more than once in a program. However, the Thingspeak block can only be used ONCE!
 * I have no guarantee on the performance and reliability of this extension. Unexpected behavior may occur (e.g. overflow, internet connection issue)
 
 ***
@@ -55,4 +56,6 @@ Please read this pages carefully before actual usage.
 * 在上傳/下載資料前，請先在程式中加上『連接Wifi模組』的指令
 * 在接上Wifi模組後，請先用『連接到AP』指令接上網絡
 * 唯一驗證本擴展是否正常運作的方法，是從瀏覽器檢查資料有否上傳到指定平台
+* 在同一個程式中，IFTTT的積木可使用多於一次；但Thingspeak的積木只能使用一次!
+	* 雖然我想不透為何一個程式要使用兩次Thingspeak的積木......
 * 本人無法保證本擴展的可靠性及表現。可能發生無法預料的錯誤(例如記憶體溢出/網絡連接問題)
