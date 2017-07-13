@@ -9,6 +9,7 @@ Please read this pages carefully before actual usage.
 ## Features:
 * Use AT commands to config your flashed Me Wifi Module (No external library needed)
 * Upload customized data to thingspeak.com
+* Download feed from thingspeak.com
 * Trigger IFTTT events through maker.ifttt.com
 * Get weather info from OpenWeatherMap.com (Suggested to use on Auriga only)
 
@@ -37,6 +38,7 @@ Please read this pages carefully before actual usage.
 ## 功能:
 * 利用AT指令控制已刷非Makeblock原廠韌體的Me Wifi Module (毋須任何外部程式庫)
 * 上傳資料至thingspeak.com
+* 從thingspeak.com下載資料
 * 觸發maker.ifttt.com事件
 * 從OpenWeatherMap讀取資料(不建議在mCore/Orion使用)
 
@@ -56,6 +58,6 @@ Please read this pages carefully before actual usage.
 * 在上傳/下載資料前，請先在程式中加上『連接Wifi模組』的指令
 * 在接上Wifi模組後，請先用『連接到AP』指令接上網絡
 * 唯一驗證本擴展是否正常運作的方法，是從瀏覽器檢查資料有否上傳到指定平台
-* 在同一個程式中，IFTTT的積木可使用多於一次；但Thingspeak的積木只能使用一次!
-	* 雖然我想不透為何一個程式要使用兩次Thingspeak的積木......
+* 在同一個程式中，IFTTT的積木可使用多於一次；但上傳到Thingspeak的積木只能使用一次!
+	* 雖然我想不透為何一個程式要使用兩次上傳到Thingspeak的積木......
 * 本人無法保證本擴展的可靠性及表現。可能發生無法預料的錯誤(例如記憶體溢出/網絡連接問題)
