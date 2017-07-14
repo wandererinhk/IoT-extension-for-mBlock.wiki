@@ -33,14 +33,14 @@ Please read this pages carefully before actual usage. English version is located
 	* 雖然我想不透為何一個程式要使用兩次上傳到Thingspeak的積木......
 * 本人無法保證本擴展的可靠性及表現。可能發生無法預料的錯誤(例如記憶體溢出/網絡連接問題)
 
+***
+
 ## Features:
 * Use AT commands to config your flashed Me Wifi Module (No external library needed)
 * Upload customized data to thingspeak.com
 * Download feed from thingspeak.com
 * Trigger IFTTT events through maker.ifttt.com
 * Get weather info from OpenWeatherMap.com (Suggested to use on Auriga only)
-
-***
 
 ## Points to note:
 * The Me Wifi Module used must be flashed with suitable firmware. **Factory firmware will not work**
